@@ -39,3 +39,4 @@ if (-not $wslOk) {
 }
 if ($failed) { Write-Host "RESULT: FAIL"; exit 1 }
 Write-Host "RESULT: PASS"
+exit 0
